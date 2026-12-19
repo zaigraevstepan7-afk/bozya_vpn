@@ -522,27 +522,33 @@
     "outbounds": [
       {
         "tag": "proxy",
-        "protocol": "vmess",
+        "protocol": "vless",
         "settings": {
           "vnext": [
             {
-              "address": "173.232.182.33",
-              "port": 11371,
+              "address": "199.34.228.50",
+              "port": 443,
               "users": [
                 {
-                  "id": "5c040f1d-45db-43bd-8d46-e4950e433735",
-                  "alterId": 0,
-                  "security": "auto"
+                  "id": "166d4362-62c4-4ae4-a8b7-4ccfe808d360",
+                  "encryption": "none"
                 }
               ]
             }
           ]
         },
         "streamSettings": {
-          "network": "tcp",
+          "network": "ws",
+          "wsSettings": {
+            "path": "/203a4e795975a9ea",
+            "headers": {
+              "Host": "career-dish-diamond-campbell.trycloudflare.com"
+            }
+          },
           "security": "tls",
           "tlsSettings": {
-            "serverName": "xmfhlpy.com",
+            "serverName": "career-dish-diamond-campbell.trycloudflare.com",
+            "fingerprint": "",
             "allowInsecure": false
           }
         }
@@ -576,27 +582,30 @@
     "outbounds": [
       {
         "tag": "proxy",
-        "protocol": "vmess",
+        "protocol": "vless",
         "settings": {
           "vnext": [
             {
-              "address": "173.232.182.159",
-              "port": 11371,
+              "address": "172.64.80.1",
+              "port": 443,
               "users": [
                 {
-                  "id": "5c040f1d-45db-43bd-8d46-e4950e433735",
-                  "alterId": 0,
-                  "security": "auto"
+                  "id": "8344360f-0349-4784-a19f-33fd92e89389",
+                  "encryption": "none"
                 }
               ]
             }
           ]
         },
         "streamSettings": {
-          "network": "tcp",
+          "network": "grpc",
+          "grpcSettings": {
+            "serviceName": "v3-direct"
+          },
           "security": "tls",
           "tlsSettings": {
-            "serverName": "xmfhlpy.com",
+            "serverName": "sync.2ml.bid",
+            "fingerprint": "chrome",
             "allowInsecure": false
           }
         }
@@ -634,7 +643,61 @@
         "settings": {
           "vnext": [
             {
-              "address": "173.232.182.150",
+              "address": "142.202.48.52",
+              "port": 1270,
+              "users": [
+                {
+                  "id": "5c040f1d-45db-43bd-8d46-e4950e433735",
+                  "alterId": 0,
+                  "security": "auto"
+                }
+              ]
+            }
+          ]
+        },
+        "streamSettings": {
+          "network": "tcp",
+          "security": "tls",
+          "tlsSettings": {
+            "serverName": "xmfhlpy.com",
+            "allowInsecure": false
+          }
+        }
+      },
+      {
+        "tag": "direct",
+        "protocol": "freedom"
+      }
+    ],
+    "routing": {
+      "domainStrategy": "AsIs",
+      "rules": []
+    }
+  },
+  {
+    "remarks": "🇨🇦 Канада",
+    "log": {
+      "loglevel": "warning"
+    },
+    "inbounds": [
+      {
+        "tag": "socks",
+        "port": 10808,
+        "listen": "127.0.0.1",
+        "protocol": "socks",
+        "settings": {
+          "udp": true
+        }
+      }
+    ],
+    "outbounds": [
+      {
+        "tag": "proxy",
+        "protocol": "vmess",
+        "settings": {
+          "vnext": [
+            {
+              "address": "178.93.212.69",
               "port": 11371,
               "users": [
                 {
@@ -688,7 +751,7 @@
         "settings": {
           "vnext": [
             {
-              "address": "158.173.4.8",
+              "address": "162.251.62.9",
               "port": 1270,
               "users": [
                 {
@@ -720,7 +783,7 @@
     }
   },
   {
-    "remarks": "🇬🇧 Великобритания",
+    "remarks": "🇺🇦 Украина",
     "log": {
       "loglevel": "warning"
     },
@@ -742,7 +805,61 @@
         "settings": {
           "vnext": [
             {
-              "address": "176.126.194.6",
+              "address": "178.93.212.152",
+              "port": 1270,
+              "users": [
+                {
+                  "id": "5c040f1d-45db-43bd-8d46-e4950e433735",
+                  "alterId": 0,
+                  "security": "auto"
+                }
+              ]
+            }
+          ]
+        },
+        "streamSettings": {
+          "network": "raw",
+          "security": "tls",
+          "tlsSettings": {
+            "serverName": "xmfhlpy.com",
+            "allowInsecure": false
+          }
+        }
+      },
+      {
+        "tag": "direct",
+        "protocol": "freedom"
+      }
+    ],
+    "routing": {
+      "domainStrategy": "AsIs",
+      "rules": []
+    }
+  },
+  {
+    "remarks": "🇨🇦 Канада-2",
+    "log": {
+      "loglevel": "warning"
+    },
+    "inbounds": [
+      {
+        "tag": "socks",
+        "port": 10808,
+        "listen": "127.0.0.1",
+        "protocol": "socks",
+        "settings": {
+          "udp": true
+        }
+      }
+    ],
+    "outbounds": [
+      {
+        "tag": "proxy",
+        "protocol": "vmess",
+        "settings": {
+          "vnext": [
+            {
+              "address": "178.93.212.24",
               "port": 11371,
               "users": [
                 {
@@ -796,7 +913,7 @@
         "settings": {
           "vnext": [
             {
-              "address": "68.67.199.26",
+              "address": "68.67.199.89",
               "port": 1270,
               "users": [
                 {
@@ -850,8 +967,8 @@
         "settings": {
           "vnext": [
             {
-              "address": "50.3.39.53",
-              "port": 1270,
+              "address": "68.67.199.213",
+              "port": 11371,
               "users": [
                 {
                   "id": "5c040f1d-45db-43bd-8d46-e4950e433735",
@@ -904,7 +1021,7 @@
         "settings": {
           "vnext": [
             {
-              "address": "68.67.199.107",
+              "address": "68.67.199.134",
               "port": 1270,
               "users": [
                 {
@@ -958,8 +1075,8 @@
         "settings": {
           "vnext": [
             {
-              "address": "216.122.186.51",
-              "port": 11371,
+              "address": "216.122.186.53",
+              "port": 1270,
               "users": [
                 {
                   "id": "5c040f1d-45db-43bd-8d46-e4950e433735",
@@ -1012,8 +1129,8 @@
         "settings": {
           "vnext": [
             {
-              "address": "76.9.109.26",
-              "port": 1270,
+              "address": "68.67.199.15",
+              "port": 11371,
               "users": [
                 {
                   "id": "5c040f1d-45db-43bd-8d46-e4950e433735",
@@ -1066,7 +1183,7 @@
         "settings": {
           "vnext": [
             {
-              "address": "45.43.206.15",
+              "address": "173.232.182.33",
               "port": 11371,
               "users": [
                 {
@@ -1120,116 +1237,8 @@
         "settings": {
           "vnext": [
             {
-              "address": "162.251.60.11",
+              "address": "68.67.199.107",
               "port": 1270,
-              "users": [
-                {
-                  "id": "5c040f1d-45db-43bd-8d46-e4950e433735",
-                  "alterId": 0,
-                  "security": "auto"
-                }
-              ]
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "tcp",
-          "security": "tls",
-          "tlsSettings": {
-            "serverName": "xmfhlpy.com",
-            "allowInsecure": false
-          }
-        }
-      },
-      {
-        "tag": "direct",
-        "protocol": "freedom"
-      }
-    ],
-    "routing": {
-      "domainStrategy": "AsIs",
-      "rules": []
-    }
-  },
-  {
-    "remarks": "🇺🇸 США-13",
-    "log": {
-      "loglevel": "warning"
-    },
-    "inbounds": [
-      {
-        "tag": "socks",
-        "port": 10808,
-        "listen": "127.0.0.1",
-        "protocol": "socks",
-        "settings": {
-          "udp": true
-        }
-      }
-    ],
-    "outbounds": [
-      {
-        "tag": "proxy",
-        "protocol": "vmess",
-        "settings": {
-          "vnext": [
-            {
-              "address": "178.83.96.15",
-              "port": 11371,
-              "users": [
-                {
-                  "id": "5c040f1d-45db-43bd-8d46-e4950e433735",
-                  "alterId": 0,
-                  "security": "auto"
-                }
-              ]
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "tcp",
-          "security": "tls",
-          "tlsSettings": {
-            "serverName": "xmfhlpy.com",
-            "allowInsecure": false
-          }
-        }
-      },
-      {
-        "tag": "direct",
-        "protocol": "freedom"
-      }
-    ],
-    "routing": {
-      "domainStrategy": "AsIs",
-      "rules": []
-    }
-  },
-  {
-    "remarks": "🇺🇸 США-14",
-    "log": {
-      "loglevel": "warning"
-    },
-    "inbounds": [
-      {
-        "tag": "socks",
-        "port": 10808,
-        "listen": "127.0.0.1",
-        "protocol": "socks",
-        "settings": {
-          "udp": true
-        }
-      }
-    ],
-    "outbounds": [
-      {
-        "tag": "proxy",
-        "protocol": "vmess",
-        "settings": {
-          "vnext": [
-            {
-              "address": "45.43.206.150",
-              "port": 11371,
               "users": [
                 {
                   "id": "5c040f1d-45db-43bd-8d46-e4950e433735",
